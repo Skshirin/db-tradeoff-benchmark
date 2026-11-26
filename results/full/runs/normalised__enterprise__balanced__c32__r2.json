@@ -1,0 +1,220 @@
+{
+ "label": "full",
+ "design": "normalised",
+ "engine": "mysql",
+ "tier": "enterprise",
+ "mix": "balanced",
+ "clients": 32,
+ "target_rate": 200.0,
+ "duration_s": 20.0,
+ "warmup_s": 5.0,
+ "seed": 2032,
+ "scheduled_ops": 5073,
+ "measured_completed_in_window": 4041,
+ "throughput_ops_s": 202.1,
+ "errors": {},
+ "error_examples": {},
+ "dispatcher_late_ops": 63,
+ "backlog_at_schedule_end": 1,
+ "drain_s": 0.06,
+ "latency_all": {
+  "count": 4043,
+  "mean_ms": 28.54,
+  "p50_ms": 12.039,
+  "p90_ms": 41.343,
+  "p95_ms": 132.735,
+  "p99_ms": 396.287,
+  "p99_9_ms": 474.111,
+  "max_ms": 578.559
+ },
+ "latency_reads": {
+  "count": 2051,
+  "mean_ms": 12.201,
+  "p50_ms": 2.649,
+  "p90_ms": 12.239,
+  "p95_ms": 51.167,
+  "p99_ms": 227.583,
+  "p99_9_ms": 292.351,
+  "max_ms": 438.271
+ },
+ "latency_writes": {
+  "count": 1992,
+  "mean_ms": 45.362,
+  "p50_ms": 20.335,
+  "p90_ms": 77.695,
+  "p95_ms": 244.991,
+  "p99_ms": 436.735,
+  "p99_9_ms": 500.735,
+  "max_ms": 578.559
+ },
+ "latency_by_op": {
+  "cancel_order": {
+   "count": 195,
+   "mean_ms": 39.607,
+   "p50_ms": 15.087,
+   "p90_ms": 71.871,
+   "p95_ms": 314.367,
+   "p99_ms": 374.783,
+   "p99_9_ms": 391.679,
+   "max_ms": 391.679
+  },
+  "order_history": {
+   "count": 780,
+   "mean_ms": 9.007,
+   "p50_ms": 2.737,
+   "p90_ms": 6.115,
+   "p95_ms": 25.983,
+   "p99_ms": 207.231,
+   "p99_9_ms": 251.007,
+   "max_ms": 274.175
+  },
+  "place_order": {
+   "count": 1202,
+   "mean_ms": 46.236,
+   "p50_ms": 20.943,
+   "p90_ms": 76.671,
+   "p95_ms": 255.487,
+   "p99_ms": 441.343,
+   "p99_9_ms": 486.911,
+   "max_ms": 560.127
+  },
+  "price_update": {
+   "count": 180,
+   "mean_ms": 58.615,
+   "p50_ms": 24.095,
+   "p90_ms": 127.167,
+   "p95_ms": 294.143,
+   "p99_ms": 471.039,
+   "p99_9_ms": 578.559,
+   "max_ms": 578.559
+  },
+  "read_order": {
+   "count": 1235,
+   "mean_ms": 12.305,
+   "p50_ms": 2.569,
+   "p90_ms": 8.463,
+   "p95_ms": 51.167,
+   "p99_ms": 230.783,
+   "p99_9_ms": 265.471,
+   "max_ms": 292.351
+  },
+  "top_sellers": {
+   "count": 36,
+   "mean_ms": 77.803,
+   "p50_ms": 37.311,
+   "p90_ms": 183.807,
+   "p95_ms": 231.295,
+   "p99_ms": 438.271,
+   "p99_9_ms": 438.271,
+   "max_ms": 438.271
+  },
+  "update_order": {
+   "count": 415,
+   "mean_ms": 39.788,
+   "p50_ms": 19.631,
+   "p90_ms": 56.863,
+   "p95_ms": 180.863,
+   "p99_ms": 401.151,
+   "p99_9_ms": 436.735,
+   "max_ms": 436.735
+  }
+ },
+ "hdr": {
+  "all": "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",
+  "reads": "HISTFAAABA94nDVVPYscRxC9el3T0ztze8OyLIdZLcdxLIcQwhyHEEaIQzgwwoECIYRwYBQJB8YI4+hwICSjQKF/gUJHDoQi40A/RbET/wS/VzXej5me+nj1qrq65sab39cHB/3ng/yU+W669OdHB1f/puCfCRNeosfPWOEMS+CcghEFHa/H/E5YY/KClZ/jNmD89k75mk6mv1OJhRtvBRtqCj31MSy4pkkdud4SsZtl5h1d+NDNhgb3eCqBwp9TpvsCSxmThkdoWiAwFF0eQiV3hMDkPKELSkL2BeguH16s8tZV6pSogpYAnMGEznVXq4DMI7xX8fCKmY8Xd+ZPfuQjcQmmZXClVTId/H8bPWmHokQEMVwogkfIomomigRRoj4ErsQcrYCM6VBr4aLMhckb0WunKCko1a2RuMf+Uauq8h/G7oNrUZt7lc2RAGolBrewSthUIMeAqvwgq4aGQcErk+W15G5pfyoaIa22oTUJCEaQgUZojeEUXmUMEgkXEAPs8DDK346qD4PkQzyhiV6jWSs+sxdBtBobQEs6NlJpSoHgDRmGVFx5BXu6NamVEXOyakdRKiRj7ahQqapRdE8QfhifaRlrHqDMHcrbmBaiJbmRFKhijOCI5jCVG35YkQWVmFqGUw9ZSyy5Rd9QqA47nHuMuViUTkWqRW5aaq+44VVJ6BPVaGKnVJmpZW2zCVxhkG0b/c2mjxTNo82qDl50KGupMqoWwS4aDtlwVhPRqo5KjX1GdqNSVsXyXBYdSR/nVu/VC4oSBH2mkdSCS4ki63Rko+r48hCZGjdPnk597MV8+nXcSx6WPo5tF2Si2jk01OA9/yUf3BfeK2vOpWx3mfUxKlynPft2SVHvMWc4pDrvQraIs8OFhVTBfIqhUmb7HAajpkeQ1J+jZQrQGGg5q/S0pHiZR1tY89jStNvkjCny02bIZ8sw3WxxnHAxJDUgI0JP8al4zbPjC5wqgG8TTGw3/CrcGZPfUh3uk9IS/yUfHuK1qQwXlOxxQoMc3xtGN+zm9JXBZWyB9BMDv1d5XtLF8JyChzS/wjN8Rwguj/HJ+E5YxWw3PKZelicEOaXfCdcj7nD11sjtAh8NX1O3w2/KcBOyDU27SOmE6328KG7x6SI4HTPda9r2+J5vqAn3GWxHy1Vwfoxv8crovOHjiqY9/hDhHYMSRiU9w1fxYlOZ79Lukox+4f0ebkKNyCreYfw9XviO0f40akYSuEvdr3hKsB+5usny4Sfi/kDFONedtp3vSVIb+CWFV/T9qMCXeAL8beT7DVWvCh5Re02U98AHZ7AufCbij1H2PVNZM3zv2VE937bb2FSj5YoMbkWFH+g9S5zJ+SbOzloHVXbWFS/PyOOa9wd4Z/jQ4a+C/wBP+Ea6",
+  "writes": "HISTFAAAA+t4nDVVu4oUQRTdunWrunp622EYlmXRYViXZZFhEREDEVkMFiMDEQMDEREDY0NTMwMREb/CjzDyd0zMPefcmunprsd9nXtuPW59/r4+OGi3D+KXe5v4GS5uHFz9jYlvO/tX7etoR/bOJntlH+1Xsse2sWRbO7VsK0M3oRnZ+rFZsRlvNsxNVhy9ASKT7mRuGGZon2DGC619gBQmEySzeaIGveFP/Vyze3aMws8cIjpOcDDCIFvFy0DZRwrRL+g5oRU5Kw430HQ6nYQZSp4ZGAGpXIQLfwSjc8xCNiF3Rii0ILjAzNBFiOjIFTQ5QWgS8mRrT3U0WSYAdJLEPJANxTSjX9AgoMnCKZ3Qo1vA4GtLEWe+j+Q93WR7rsgRfxABB79imqpFHBEE6aCNvECWagprhRyiJ5mFkoiPGjNmtTqoErQlhkoKpUpPdRbuAOlhBhvR4T0VdfiQG9YgKSmhimhRGpXYyUzz2YnUm3urqcKiwqnVhrpXZQythdkCn1QreukQsnRotTqkaNHwbRCDBq9BFMQL04TRrXGNhENfeCUmZ7TWEv7OeTjAy9wWrsIQGVwgHOM5Ow22IbIWayGyAQSWoLImTagbjMItEsrEFRlWZIokE+YJrJIhbAKkQTbkkN6sLBpIIZrs++pXxfSowiJJ4ho3cgZv1ovkBE6C6bBZqfTsQSVhqk8bk223S+xwrFWi6lOf9au9hBGL5owRla+pkwB7Eo25wwWBglhCTD0Yq0INa7FotHCcmVs9HLQmBL7l2vr2Y+DYniIhdSqwf0EWtwJjxgIUTm7rFYjM2vulb4VY95KS5RR7Zr9PLJQZBO0SKLL1daxlvV/U3ve+YC1VER4Tzj1zpBMtaV9sIBx7WFsB8RSnHg6JuZ8xOU4HjLOO1Jhx7vsJnUnkzxiVHvsmz5fcDz2eXCspMvRGPsbOMjCe6ciGZCn0dLPmmZx0thNnAV6GX9sOSoMg2JUdC88OahOmY0ufIPSALI4IaSPbLE/Z7sUhpEPqEQxWeFi2Z7w5tniOYM2L4Mwf2jN/DeWXxvvm0u7gieP7DkMT6truoruB+IWyHuWX1LGguJAu0L0JtVN/jC/4f4RT+Br6E2BvIDyB4nMIJvTuyseF8n0H+TFMr/Hl+Izk3kfzJbDv4PINLLYA9kP3i+hZ4n0Bl5cwHKFt59BcQXwOP6f2k9ycQ0oyEPMSRizDFsP3EH0lKZ9E1BN7YH+o/kGZLnWpkkliXMb1CnxP5XvuN08BejUDY0PtuN9tkxfNz6pvlAPCrHVDMFuxd4LlVrRYePVdoHcJ2rbohxYd78iIYzBK5UwL4S1g/jYk/R+DiDm0"
+ },
+ "service_by_op": {
+  "cancel_order": {
+   "count": 195,
+   "mean_ms": 29.18,
+   "p50_ms": 14.687,
+   "p90_ms": 65.151,
+   "p95_ms": 106.559,
+   "p99_ms": 348.415,
+   "p99_9_ms": 391.167,
+   "max_ms": 391.167
+  },
+  "order_history": {
+   "count": 780,
+   "mean_ms": 3.917,
+   "p50_ms": 2.285,
+   "p90_ms": 4.819,
+   "p95_ms": 11.063,
+   "p99_ms": 47.007,
+   "p99_9_ms": 66.431,
+   "max_ms": 77.759
+  },
+  "place_order": {
+   "count": 1202,
+   "mean_ms": 38.855,
+   "p50_ms": 20.399,
+   "p90_ms": 76.287,
+   "p95_ms": 166.783,
+   "p99_ms": 413.183,
+   "p99_9_ms": 468.735,
+   "max_ms": 471.295
+  },
+  "price_update": {
+   "count": 180,
+   "mean_ms": 46.561,
+   "p50_ms": 23.503,
+   "p90_ms": 104.063,
+   "p95_ms": 174.463,
+   "p99_ms": 307.455,
+   "p99_9_ms": 578.047,
+   "max_ms": 578.047
+  },
+  "read_order": {
+   "count": 1235,
+   "mean_ms": 4.459,
+   "p50_ms": 2.107,
+   "p90_ms": 5.843,
+   "p95_ms": 14.023,
+   "p99_ms": 56.511,
+   "p99_9_ms": 94.847,
+   "max_ms": 163.455
+  },
+  "top_sellers": {
+   "count": 36,
+   "mean_ms": 71.243,
+   "p50_ms": 37.023,
+   "p90_ms": 182.783,
+   "p95_ms": 219.391,
+   "p99_ms": 380.671,
+   "p99_9_ms": 380.671,
+   "max_ms": 380.671
+  },
+  "update_order": {
+   "count": 415,
+   "mean_ms": 32.2,
+   "p50_ms": 19.103,
+   "p90_ms": 51.519,
+   "p95_ms": 114.687,
+   "p99_ms": 235.647,
+   "p99_9_ms": 434.175,
+   "max_ms": 434.175
+  }
+ },
+ "bytes_written": 71285248,
+ "bytes_written_per_write_op": 35821.7,
+ "energy_j": null,
+ "energy_j_per_1000_ops": null,
+ "energy_note": "Intel RAPL not exposed on this host - energy not measured",
+ "container": {
+  "samples": 39,
+  "cpu_pct_mean": 49.7,
+  "cpu_pct_max": 96.1,
+  "mem_mib_max": 1037.3
+ },
+ "storage_after": {
+  "data_bytes": 50954240,
+  "index_bytes": 30507008,
+  "total_bytes": 81461248
+ },
+ "host": {
+  "python": "3.11.0",
+  "platform": "Windows-10-10.0.26300-SP0"
+ },
+ "finished": "2026-11-23T19:15:54"
+}

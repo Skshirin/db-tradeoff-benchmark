@@ -1,0 +1,9 @@
+{
+ "design": "referenced",
+ "tier": "enterprise",
+ "load_s": 12.27,
+ "data_bytes": 26460160,
+ "index_bytes": 53948416,
+ "total_bytes": 80408576,
+ "logical_data_bytes": 68666738
+}

@@ -1,0 +1,10 @@
+design,tier,load_s,data_mib,index_mib,total_mib
+embedded,baseline,2.47,9.46484375,6.96484375,16.4296875
+embedded,enterprise,22.11,54.921875,40.6484375,95.5703125
+embedded,medium,4.19,18.390625,16.421875,34.8125
+normalised,baseline,3.06,12.515625,4.046875,16.5625
+normalised,enterprise,30.3,45.59375,28.09375,73.6875
+normalised,medium,5.38,19.59375,11.09375,30.6875
+referenced,baseline,1.54,7.296875,7.18359375,14.48046875
+referenced,enterprise,12.27,25.234375,51.44921875,76.68359375
+referenced,medium,4.14,10.890625,17.59765625,28.48828125

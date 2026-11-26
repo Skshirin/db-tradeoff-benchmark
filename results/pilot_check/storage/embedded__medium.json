@@ -1,0 +1,9 @@
+{
+ "design": "embedded",
+ "tier": "medium",
+ "load_s": 4.19,
+ "data_bytes": 19283968,
+ "index_bytes": 17219584,
+ "total_bytes": 36503552,
+ "logical_data_bytes": 41253747
+}

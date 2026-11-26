@@ -1,0 +1,77 @@
+{
+ "explainVersion": "1",
+ "queryPlanner": {
+  "namespace": "shop_emb.orders",
+  "parsedQuery": {
+   "_id": {
+    "$eq": 5001
+   }
+  },
+  "indexFilterSet": false,
+  "queryHash": "9B5DE45B",
+  "planCacheShapeHash": "9B5DE45B",
+  "planCacheKey": "B4738D99",
+  "optimizationTimeMillis": 39,
+  "maxIndexedOrSolutionsReached": false,
+  "maxIndexedAndSolutionsReached": false,
+  "maxScansToExplodeReached": false,
+  "prunedSimilarIndexes": false,
+  "winningPlan": {
+   "isCached": false,
+   "stage": "EXPRESS_IXSCAN",
+   "keyPattern": "{ _id: 1 }",
+   "indexName": "_id_"
+  },
+  "rejectedPlans": []
+ },
+ "executionStats": {
+  "executionSuccess": true,
+  "nReturned": 1,
+  "executionTimeMillis": 60,
+  "totalKeysExamined": 1,
+  "totalDocsExamined": 1,
+  "executionStages": {
+   "isCached": false,
+   "stage": "EXPRESS_IXSCAN",
+   "keyPattern": "{ _id: 1 }",
+   "indexName": "_id_",
+   "keysExamined": 1,
+   "docsExamined": 1,
+   "nReturned": 1
+  }
+ },
+ "command": {
+  "find": "orders",
+  "filter": {
+   "_id": 5001
+  },
+  "$db": "shop_emb"
+ },
+ "serverInfo": {
+  "host": "b026ca9cb60c",
+  "port": 27017,
+  "version": "8.0.34",
+  "gitVersion": "51db4515a6597aedcf6188ee4e48a27e65b065ae"
+ },
+ "serverParameters": {
+  "internalQueryFacetBufferSizeBytes": 104857600,
+  "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+  "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+  "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+  "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+  "internalQueryProhibitBlockingMergeOnMongoS": 0,
+  "internalQueryMaxAddToSetBytes": 104857600,
+  "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+  "internalQueryFrameworkControl": "trySbeRestricted",
+  "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+ },
+ "ok": 1.0,
+ "$clusterTime": {
+  "clusterTime": "Timestamp(1795439272, 13)",
+  "signature": {
+   "hash": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+   "keyId": 0
+  }
+ },
+ "operationTime": "Timestamp(1795439272, 13)"
+}

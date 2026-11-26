@@ -1,0 +1,19 @@
+{
+ "normalised": {
+  "data_bytes": 47808512,
+  "index_bytes": 29458432,
+  "total_bytes": 77266944
+ },
+ "referenced": {
+  "data_bytes": 25550848,
+  "index_bytes": 50561024,
+  "total_bytes": 76111872,
+  "logical_data_bytes": 68666738
+ },
+ "embedded": {
+  "data_bytes": 56750080,
+  "index_bytes": 42622976,
+  "total_bytes": 99373056,
+  "logical_data_bytes": 119145066
+ }
+}

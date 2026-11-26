@@ -1,0 +1,63 @@
+# MySQL 8.4 LTS and MongoDB 8.0 under identical resource limits and aligned durability.
+# Benchmarks run ONE database at a time (the other is stopped) so they never share CPU.
+#
+#   docker compose -f docker/docker-compose.yml up -d mysql      # or: mongo
+#   docker compose -f docker/docker-compose.yml --profile monitoring up -d   # optional Prometheus + cAdvisor
+name: dbtradeoff
+
+x-limits: &limits
+  cpus: "${DB_CPUS:-1.0}"
+  mem_limit: "${DB_MEM:-2g}"
+
+services:
+  mysql:
+    image: mysql:8.4
+    <<: *limits
+    container_name: dbt-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: bench
+      MYSQL_DATABASE: shop
+    command:
+      - --innodb-buffer-pool-size=${DB_CACHE:-512M}   # same cache budget as WiredTiger below
+      - --innodb-flush-log-at-trx-commit=1            # durable commit (fsync per commit)
+      - --sync-binlog=1
+      - --log-bin=binlog
+      - --innodb-flush-method=O_DIRECT
+      - --max-connections=500
+      - --performance-schema=ON
+      - --skip-name-resolve
+    ports: ["127.0.0.1:${MYSQL_PORT:-33061}:3306"]
+    volumes: [mysql-data:/var/lib/mysql]
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-pbench"]
+      interval: 3s
+      retries: 60
+
+  mongo:
+    image: mongo:8.0
+    <<: *limits
+    container_name: dbt-mongo
+    # single-node replica set: required for multi-document transactions (referenced design)
+    command: ["mongod", "--replSet", "rs0", "--bind_ip_all", "--wiredTigerCacheSizeGB", "${MONGO_CACHE_GB:-0.5}"]
+    ports: ["127.0.0.1:${MONGO_PORT:-27018}:27017"]
+    volumes: [mongo-data:/data/db]
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "try { rs.status().ok } catch (e) { rs.initiate({_id:'rs0', members:[{_id:0, host:'localhost:27017'}]}).ok }"]
+      interval: 3s
+      retries: 60
+
+  cadvisor:
+    profiles: ["monitoring"]
+    image: gcr.io/cadvisor/cadvisor:v0.49.1
+    ports: ["127.0.0.1:8080:8080"]
+    volumes: ["/:/rootfs:ro", "/var/run:/var/run:ro", "/sys:/sys:ro", "/var/lib/docker/:/var/lib/docker:ro"]
+
+  prometheus:
+    profiles: ["monitoring"]
+    image: prom/prometheus:v2.53.0
+    ports: ["127.0.0.1:9090:9090"]
+    volumes: ["./prometheus.yml:/etc/prometheus/prometheus.yml:ro"]
+
+volumes:
+  mysql-data:
+  mongo-data:

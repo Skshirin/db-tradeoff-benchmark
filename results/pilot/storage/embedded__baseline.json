@@ -1,0 +1,9 @@
+{
+ "design": "embedded",
+ "tier": "baseline",
+ "load_s": 2.47,
+ "data_bytes": 9924608,
+ "index_bytes": 7303168,
+ "total_bytes": 17227776,
+ "logical_data_bytes": 20496605
+}

@@ -1,0 +1,207 @@
+{
+ "explainVersion": "1",
+ "stages": [
+  {
+   "$cursor": {
+    "queryPlanner": {
+     "namespace": "shop_ref.orders",
+     "parsedQuery": {
+      "_id": {
+       "$eq": 5001
+      }
+     },
+     "indexFilterSet": false,
+     "queryHash": "9B5DE45B",
+     "planCacheShapeHash": "9B5DE45B",
+     "planCacheKey": "B4738D99",
+     "optimizationTimeMillis": 0,
+     "maxIndexedOrSolutionsReached": false,
+     "maxIndexedAndSolutionsReached": false,
+     "maxScansToExplodeReached": false,
+     "prunedSimilarIndexes": false,
+     "winningPlan": {
+      "isCached": false,
+      "stage": "EXPRESS_IXSCAN",
+      "keyPattern": "{ _id: 1 }",
+      "indexName": "_id_"
+     },
+     "rejectedPlans": []
+    },
+    "executionStats": {
+     "executionSuccess": true,
+     "nReturned": 1,
+     "executionTimeMillis": 65,
+     "totalKeysExamined": 1,
+     "totalDocsExamined": 1,
+     "executionStages": {
+      "isCached": false,
+      "stage": "EXPRESS_IXSCAN",
+      "keyPattern": "{ _id: 1 }",
+      "indexName": "_id_",
+      "keysExamined": 1,
+      "docsExamined": 1,
+      "nReturned": 1
+     }
+    }
+   },
+   "nReturned": 1,
+   "executionTimeMillisEstimate": 1
+  },
+  {
+   "$lookup": {
+    "from": "customers",
+    "as": "c",
+    "localField": "customer_id",
+    "foreignField": "_id"
+   },
+   "totalDocsExamined": 1,
+   "totalKeysExamined": 1,
+   "collectionScans": 0,
+   "indexesUsed": [
+    "_id_"
+   ],
+   "nReturned": 1,
+   "executionTimeMillisEstimate": 5
+  },
+  {
+   "$lookup": {
+    "from": "order_items",
+    "as": "items",
+    "localField": "_id",
+    "foreignField": "order_id",
+    "let": {},
+    "pipeline": [
+     {
+      "$sort": {
+       "line_no": 1
+      }
+     },
+     {
+      "$lookup": {
+       "from": "products",
+       "localField": "product_id",
+       "foreignField": "_id",
+       "as": "p",
+       "pipeline": [
+        {
+         "$lookup": {
+          "from": "categories",
+          "localField": "category_id",
+          "foreignField": "_id",
+          "as": "cat"
+         }
+        },
+        {
+         "$lookup": {
+          "from": "sellers",
+          "localField": "seller_id",
+          "foreignField": "_id",
+          "as": "s"
+         }
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "totalDocsExamined": 4,
+   "totalKeysExamined": 4,
+   "collectionScans": 0,
+   "indexesUsed": [
+    "_id_",
+    "order_id_1_line_no_1"
+   ],
+   "nReturned": 1,
+   "executionTimeMillisEstimate": 46
+  }
+ ],
+ "queryShapeHash": "C79D26C4ECF7C1281E329DFBBE497FF07D190974A3D9CBEA7375DAAC379F14C7",
+ "serverInfo": {
+  "host": "b026ca9cb60c",
+  "port": 27017,
+  "version": "8.0.34",
+  "gitVersion": "51db4515a6597aedcf6188ee4e48a27e65b065ae"
+ },
+ "serverParameters": {
+  "internalQueryFacetBufferSizeBytes": 104857600,
+  "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+  "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+  "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+  "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+  "internalQueryProhibitBlockingMergeOnMongoS": 0,
+  "internalQueryMaxAddToSetBytes": 104857600,
+  "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+  "internalQueryFrameworkControl": "trySbeRestricted",
+  "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+ },
+ "command": {
+  "aggregate": "orders",
+  "pipeline": [
+   {
+    "$match": {
+     "_id": 5001
+    }
+   },
+   {
+    "$lookup": {
+     "from": "customers",
+     "localField": "customer_id",
+     "foreignField": "_id",
+     "as": "c"
+    }
+   },
+   {
+    "$lookup": {
+     "from": "order_items",
+     "localField": "_id",
+     "foreignField": "order_id",
+     "as": "items",
+     "pipeline": [
+      {
+       "$sort": {
+        "line_no": 1
+       }
+      },
+      {
+       "$lookup": {
+        "from": "products",
+        "localField": "product_id",
+        "foreignField": "_id",
+        "as": "p",
+        "pipeline": [
+         {
+          "$lookup": {
+           "from": "categories",
+           "localField": "category_id",
+           "foreignField": "_id",
+           "as": "cat"
+          }
+         },
+         {
+          "$lookup": {
+           "from": "sellers",
+           "localField": "seller_id",
+           "foreignField": "_id",
+           "as": "s"
+          }
+         }
+        ]
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "cursor": {},
+  "$db": "shop_ref"
+ },
+ "ok": 1.0,
+ "$clusterTime": {
+  "clusterTime": "Timestamp(1795439249, 1)",
+  "signature": {
+   "hash": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+   "keyId": 0
+  }
+ },
+ "operationTime": "Timestamp(1795439249, 1)"
+}

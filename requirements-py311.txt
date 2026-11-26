@@ -1,0 +1,20 @@
+# Python 3.11 variant of requirements.txt (Windows 11, Python 3.11.x).
+# The original requirements.txt (Python 3.13.17, used for the recorded pilot results) is unchanged.
+#
+# Differences from requirements.txt:
+#   numpy   2.5.3  -> 2.4.6   numpy 2.5 requires Python >=3.12; 2.4.6 is the newest release for 3.11
+#   scipy   1.18.1 -> 1.17.1  scipy 1.18 requires Python >=3.12; 1.17.1 is the newest release for 3.11
+#   matplotlib added          imported by bench/plots.py but missing from requirements.txt
+# Every other pin is identical.
+PyMySQL==1.2.3
+cryptography==50.0.1      # MySQL 8 caching_sha2_password authentication
+pymongo==4.19.0
+hdrhistogram==0.10.8
+numpy==2.4.6
+pandas==3.0.5
+pyarrow==26.0.0
+scipy==1.17.1
+Faker==40.43.0
+huggingface_hub==2.3.0
+pytest==9.1.1
+matplotlib==3.11.2

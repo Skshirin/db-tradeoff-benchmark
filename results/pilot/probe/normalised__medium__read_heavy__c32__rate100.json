@@ -1,0 +1,215 @@
+{
+ "label": "probe",
+ "design": "normalised",
+ "engine": "mysql",
+ "tier": "medium",
+ "mix": "read_heavy",
+ "clients": 32,
+ "target_rate": 100,
+ "duration_s": 10.0,
+ "warmup_s": 3.0,
+ "seed": 7,
+ "scheduled_ops": 1341,
+ "measured_completed_in_window": 1057,
+ "throughput_ops_s": 105.7,
+ "errors": {},
+ "error_examples": {},
+ "dispatcher_late_ops": 0,
+ "backlog_at_schedule_end": 1,
+ "drain_s": 0.06,
+ "latency_all": {
+  "count": 1058,
+  "mean_ms": 1.669,
+  "p50_ms": 1.356,
+  "p90_ms": 2.423,
+  "p95_ms": 3.441,
+  "p99_ms": 5.895,
+  "p99_9_ms": 16.783,
+  "max_ms": 30.639
+ },
+ "latency_reads": {
+  "count": 1004,
+  "mean_ms": 1.548,
+  "p50_ms": 1.34,
+  "p90_ms": 2.008,
+  "p95_ms": 2.551,
+  "p99_ms": 5.027,
+  "p99_9_ms": 8.287,
+  "max_ms": 30.639
+ },
+ "latency_writes": {
+  "count": 54,
+  "mean_ms": 3.913,
+  "p50_ms": 3.325,
+  "p90_ms": 5.391,
+  "p95_ms": 5.851,
+  "p99_ms": 13.535,
+  "p99_9_ms": 16.783,
+  "max_ms": 16.783
+ },
+ "latency_by_op": {
+  "cancel_order": {
+   "count": 10,
+   "mean_ms": 4.692,
+   "p50_ms": 1.865,
+   "p90_ms": 10.967,
+   "p95_ms": 16.783,
+   "p99_ms": 16.783,
+   "p99_9_ms": 16.783,
+   "max_ms": 16.783
+  },
+  "order_history": {
+   "count": 363,
+   "mean_ms": 1.672,
+   "p50_ms": 1.465,
+   "p90_ms": 2.029,
+   "p95_ms": 2.383,
+   "p99_ms": 4.447,
+   "p99_9_ms": 30.639,
+   "max_ms": 30.639
+  },
+  "place_order": {
+   "count": 26,
+   "mean_ms": 3.969,
+   "p50_ms": 3.477,
+   "p90_ms": 4.483,
+   "p95_ms": 5.851,
+   "p99_ms": 13.535,
+   "p99_9_ms": 13.535,
+   "max_ms": 13.535
+  },
+  "price_update": {
+   "count": 6,
+   "mean_ms": 3.284,
+   "p50_ms": 2.771,
+   "p90_ms": 3.979,
+   "p95_ms": 4.049,
+   "p99_ms": 4.049,
+   "p99_9_ms": 4.049,
+   "max_ms": 4.049
+  },
+  "read_order": {
+   "count": 631,
+   "mean_ms": 1.443,
+   "p50_ms": 1.269,
+   "p90_ms": 1.869,
+   "p95_ms": 2.371,
+   "p99_ms": 5.895,
+   "p99_9_ms": 8.083,
+   "max_ms": 8.287
+  },
+  "top_sellers": {
+   "count": 10,
+   "mean_ms": 3.655,
+   "p50_ms": 3.521,
+   "p90_ms": 4.135,
+   "p95_ms": 6.499,
+   "p99_ms": 6.499,
+   "p99_9_ms": 6.499,
+   "max_ms": 6.499
+  },
+  "update_order": {
+   "count": 12,
+   "mean_ms": 3.458,
+   "p50_ms": 3.325,
+   "p90_ms": 3.955,
+   "p95_ms": 3.955,
+   "p99_ms": 5.387,
+   "p99_9_ms": 5.387,
+   "max_ms": 5.387
+  }
+ },
+ "service_by_op": {
+  "cancel_order": {
+   "count": 10,
+   "mean_ms": 3.393,
+   "p50_ms": 1.681,
+   "p90_ms": 2.823,
+   "p95_ms": 16.543,
+   "p99_ms": 16.543,
+   "p99_9_ms": 16.543,
+   "max_ms": 16.543
+  },
+  "order_history": {
+   "count": 363,
+   "mean_ms": 1.423,
+   "p50_ms": 1.244,
+   "p90_ms": 1.709,
+   "p95_ms": 2.179,
+   "p99_ms": 4.053,
+   "p99_9_ms": 30.223,
+   "max_ms": 30.223
+  },
+  "place_order": {
+   "count": 26,
+   "mean_ms": 3.742,
+   "p50_ms": 3.221,
+   "p90_ms": 4.259,
+   "p95_ms": 5.619,
+   "p99_ms": 13.239,
+   "p99_9_ms": 13.239,
+   "max_ms": 13.239
+  },
+  "price_update": {
+   "count": 6,
+   "mean_ms": 3.008,
+   "p50_ms": 2.567,
+   "p90_ms": 3.651,
+   "p95_ms": 3.769,
+   "p99_ms": 3.769,
+   "p99_9_ms": 3.769,
+   "max_ms": 3.769
+  },
+  "read_order": {
+   "count": 631,
+   "mean_ms": 1.166,
+   "p50_ms": 1.031,
+   "p90_ms": 1.448,
+   "p95_ms": 1.859,
+   "p99_ms": 4.523,
+   "p99_9_ms": 7.287,
+   "max_ms": 7.775
+  },
+  "top_sellers": {
+   "count": 10,
+   "mean_ms": 3.418,
+   "p50_ms": 3.281,
+   "p90_ms": 3.935,
+   "p95_ms": 6.279,
+   "p99_ms": 6.279,
+   "p99_9_ms": 6.279,
+   "max_ms": 6.279
+  },
+  "update_order": {
+   "count": 12,
+   "mean_ms": 3.254,
+   "p50_ms": 3.235,
+   "p90_ms": 3.811,
+   "p95_ms": 3.811,
+   "p99_ms": 5.023,
+   "p99_9_ms": 5.023,
+   "max_ms": 5.023
+  }
+ },
+ "bytes_written": 2696704,
+ "bytes_written_per_write_op": 49939.0,
+ "energy_j": null,
+ "energy_j_per_1000_ops": null,
+ "energy_note": "Intel RAPL not exposed on this host - energy not measured",
+ "container": {
+  "samples": 20,
+  "cpu_pct_mean": 9.0,
+  "cpu_pct_max": 12.7,
+  "mem_mib_max": 675.3
+ },
+ "storage_after": {
+  "data_bytes": 20545536,
+  "index_bytes": 11632640,
+  "total_bytes": 32178176
+ },
+ "host": {
+  "python": "3.13.17",
+  "platform": "Linux-6.18.44-fc-v153-x86_64-with-glibc2.39"
+ },
+ "finished": "2026-10-25T10:33:15"
+}

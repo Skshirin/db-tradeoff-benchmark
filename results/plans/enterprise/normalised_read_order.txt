@@ -1,0 +1,7 @@
+-> Nested loop inner join  (cost=1.4 rows=1) (actual time=0.0355..0.0374 rows=1 loops=1)
+    -> Nested loop inner join  (cost=1.05 rows=1) (actual time=0.0305..0.0322 rows=1 loops=1)
+        -> Nested loop inner join  (cost=0.7 rows=1) (actual time=0.0268..0.0283 rows=1 loops=1)
+            -> Index lookup on i using PRIMARY (order_id=100001)  (cost=0.35 rows=1) (actual time=0.00568..0.0069 rows=1 loops=1)
+            -> Single-row index lookup on p using PRIMARY (id=i.product_id)  (cost=0.35 rows=1) (actual time=0.00748..0.00753 rows=1 loops=1)
+        -> Single-row index lookup on cat using PRIMARY (id=p.category_id)  (cost=0.35 rows=1) (actual time=0.00337..0.00343 rows=1 loops=1)
+    -> Single-row index lookup on s using PRIMARY (id=p.seller_id)  (cost=0.35 rows=1) (actual time=0.00439..0.00448 rows=1 loops=1)

@@ -1,0 +1,9 @@
+{
+ "design": "embedded",
+ "tier": "enterprise",
+ "load_s": 22.11,
+ "data_bytes": 57589760,
+ "index_bytes": 42622976,
+ "total_bytes": 100212736,
+ "logical_data_bytes": 119145066
+}

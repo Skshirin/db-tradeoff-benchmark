@@ -1,0 +1,220 @@
+{
+ "label": "pilot",
+ "design": "normalised",
+ "engine": "mysql",
+ "tier": "medium",
+ "mix": "write_heavy",
+ "clients": 128,
+ "target_rate": 200.0,
+ "duration_s": 20.0,
+ "warmup_s": 5.0,
+ "seed": 2128,
+ "scheduled_ops": 4911,
+ "measured_completed_in_window": 3881,
+ "throughput_ops_s": 194.1,
+ "errors": {},
+ "error_examples": {},
+ "dispatcher_late_ops": 273,
+ "backlog_at_schedule_end": 1,
+ "drain_s": 0.24,
+ "latency_all": {
+  "count": 3882,
+  "mean_ms": 3.506,
+  "p50_ms": 2.749,
+  "p90_ms": 5.331,
+  "p95_ms": 7.215,
+  "p99_ms": 14.647,
+  "p99_9_ms": 59.935,
+  "max_ms": 94.527
+ },
+ "latency_reads": {
+  "count": 355,
+  "mean_ms": 4.056,
+  "p50_ms": 1.196,
+  "p90_ms": 2.399,
+  "p95_ms": 37.695,
+  "p99_ms": 53.471,
+  "p99_9_ms": 84.159,
+  "max_ms": 84.159
+ },
+ "latency_writes": {
+  "count": 3527,
+  "mean_ms": 3.451,
+  "p50_ms": 2.855,
+  "p90_ms": 5.371,
+  "p95_ms": 7.171,
+  "p99_ms": 12.751,
+  "p99_9_ms": 23.471,
+  "max_ms": 94.527
+ },
+ "latency_by_op": {
+  "cancel_order": {
+   "count": 387,
+   "mean_ms": 2.277,
+   "p50_ms": 1.616,
+   "p90_ms": 3.327,
+   "p95_ms": 4.323,
+   "p99_ms": 7.943,
+   "p99_9_ms": 94.527,
+   "max_ms": 94.527
+  },
+  "order_history": {
+   "count": 121,
+   "mean_ms": 1.401,
+   "p50_ms": 1.281,
+   "p90_ms": 1.928,
+   "p95_ms": 2.227,
+   "p99_ms": 2.637,
+   "p99_9_ms": 2.743,
+   "max_ms": 2.743
+  },
+  "place_order": {
+   "count": 2153,
+   "mean_ms": 3.437,
+   "p50_ms": 2.909,
+   "p90_ms": 5.107,
+   "p95_ms": 6.463,
+   "p99_ms": 10.127,
+   "p99_9_ms": 18.927,
+   "max_ms": 24.223
+  },
+  "price_update": {
+   "count": 382,
+   "mean_ms": 5.208,
+   "p50_ms": 4.077,
+   "p90_ms": 9.575,
+   "p95_ms": 12.311,
+   "p99_ms": 18.447,
+   "p99_9_ms": 31.247,
+   "max_ms": 31.247
+  },
+  "read_order": {
+   "count": 214,
+   "mean_ms": 1.355,
+   "p50_ms": 1.105,
+   "p90_ms": 1.958,
+   "p95_ms": 2.489,
+   "p99_ms": 4.823,
+   "p99_9_ms": 12.175,
+   "max_ms": 12.175
+  },
+  "top_sellers": {
+   "count": 20,
+   "mean_ms": 49.017,
+   "p50_ms": 46.015,
+   "p90_ms": 66.559,
+   "p95_ms": 69.183,
+   "p99_ms": 84.159,
+   "p99_9_ms": 84.159,
+   "max_ms": 84.159
+  },
+  "update_order": {
+   "count": 605,
+   "mean_ms": 3.141,
+   "p50_ms": 2.701,
+   "p90_ms": 4.583,
+   "p95_ms": 6.175,
+   "p99_ms": 10.159,
+   "p99_9_ms": 13.383,
+   "max_ms": 13.423
+  }
+ },
+ "hdr": {
+  "all": "HISTFAAABRJ4nD1WO44kRRCdjIyKysrOqerZ3tUIDQih0WgthIGBgTE2WmONNdZAHAADgxPg4GAiDA7AAbAx1+AAnIAD4OCiFRLvvchlerqyujI+L15EReT73/90ubrqv17lX51r4WV9vl89/p0Pfl7tO9vs2hZ7jvXOPrBbezTT/af2YBfsHHh6soKdVbJYFmxsWA+sFeLawd3hBdcCoWtcKRfGJ4st2Cn4Lr7YM68yCPHA07w3CJmEbWlmFJUpLCVgyucPWHE8WExmi5sMrzF1nVJw5ETi7vTMrRKVUenWhLlSUZ4LbAso1L2Gp4EqMaALSwWbCrl4/vZFpvGzzG0I/O8Fn6iu4GJTiE54guHchGy1zSWM60aRZbqHCJ2sFkVB0JknYgcj1CTFVMZaFTDuT+QAkpaeoF88o5wgjdSWDLsIZIkE/C6AOpMmTOJhC2Croj8FNxc510Jxekck0FSlvkaJk0N+5cYqi1K+ATpaOsRhVZVUT6b9RP5nImHmJAoZynvMnUKqyW86XGiLLrI4mIyqAlmywkgfiFoVvN0qFXjIuuwI+oKkk8NIs5lBtwB4zzyDUH7oEbnQx8lW5sadpcFseGmzHKSQBcPsJbtSr5LQtw5VaEf6W7OAPpBEg7noXLwV6w03zZu1iNYhZHDRWpxdG3TyRDL4gzh2ow3jD+BpAx+PASUfTgMR3VswrPD9DMHem40mW/A37Nw7zHs7AwpMwC0Awp5Dse8deAdu8MvOscPx2Omh9YEvPkQ5dsdtJx0AOYZjF18gdsjSPwR3aDy13XbUXN/BZHRsYtEfOIENa7sNsBPnNoBqxADEDssGKwQcvfSnAIQb/INFI0GE553YEDb4DR9ApXAgu5cosMYNAEJ9gpdB3nZECpPBwDtS7wbUsIekcOl7o0dTuiP24A7cVjrgo7EgX3SEwuETlpDWBrDgsdARa0Bsqm7yH9DGbtMK+R6Mh4KN6BA5aETkjMyyEFUmzE1XPcgkqNILHsTcvbIqW26TF6ixJvAZyDcqFbValSOGVGDMCuNjmSBnzuaiWm2sdQFl8braSkliVfVehmcnBBhCZqQmwXl1vWw0MN+foudgrrc0Eezl2VGzgwBqyZcqreg/lvTJMCi+2PShtsxoBQMth3VQNFT4ksZETbFIXNnGq8wuCgK01dn6NHTSMZCuzJ7PpqYXvqrBkDiiBm3q8J7DJJiElg5DrzzLgbz25CabFDqPi/ui8CtToPmjHLWkHGb7SBZEXc4zq2wROSJtzCkiKpbkVrUDWJ5hcnQAEtgzhapxYNkDxU2ZCUYg+Kk27IqIiS45fMjd4jm61cPnbKb7wzQ4lQVyw2lcLQuHWrDoFwxQjYAcLJqLoX7Lcad5xP6cFzVOEs3h40uOKo0dcZRQghbIgTxWaubQIYicM7OfW85cavoNvUUmeuF0UW9OwfR/wOI64yx6wqOJ9A8Jn6zqoKOCuuA8xLn3TPMa7v3QYCni7JCNm4mEqts8GGnE3wIphirsQguHKL5fq+wz2Hvc8Xx1D/XbJNakT/trHhZWRnrReSw9rAr1XhThgOUf2w1QsXQfeNLwOplkTByNpHCeUaD6gJ1NZ49r+yjfxw3wT9j7EuvXELizD+0r0fICOp9BkFx8gd2aY85e2SeAdAAz3by2N8W+wWmSgfxQcLnY78X+KfYtbP4V9rn9afYSth9BIo+gvxUM+pd+J5y/FPu32I/V3lLoj2pvzP4DrlZCGQ==",
+  "reads": "HISTFAAAAVJ4nD1QsUoDQRC9eTt7y3LEI4TjCDGECEcqEREJkiK1VRDxI/wA/8AfCNaprC0t/AwLP8LOPgi+mTucZXdnZt97Mzunzy+TosBZ0VsYbrEjrU6K7U+f+K5QQXCOGgkzTHhPEEBLyKBn0RgjYmqUPAMiogqEO2pEo4EKAbWWTLoYLXIbFrEEDElfLC0lhXUIKKKi5pgqPddNOnDVSEx5pDrUpQTfshHgqrbFy4oay5Q0lM72wqhL/08cwFHRV8p9I+K4aJBgS5P/IHu6B3iDQU08a0XyzFkGp0amUmuyyWntf1s1bDh0Gp9ihY6phsiEsS4IbzhZLLBRzpmAJYgQCoy4NuTcMep8rXGPG1ySsyS2pX/NrHXc6RxTkiObusItq+wFcz4usMI78ISD4AIPeEs4jPCVcJxih0dsvXzEh5C/05l/8lXwK9gHHEHQZ8AfKCQc9Q==",
+  "writes": "HISTFAAABIJ4nDVWsY4kNRRcl1+7PR5Pzw5zq+UECKHV6gKETicCAoQuBsITIkB8AEII8QUkSIiYgO8h4GtILiWjql7v9Ey3x36uV6/es93v//bn9ebm8NVNfur+LLqtL7ab12+z468Vv+KAExa84PM9fIB7vAbc/hSPuHLkjC+x4jku+BA/xhEf42e8wTd4hTv283vlNFotnIPC6+R7xZFgbMQBHLtna2XnwisW/rmgBo7EO9Cw0qgSiLezrA+25g354A0llhAsAkY8h4ZPRj1qHItGYqVlMYUSbhqtRjUp3psbabLuTEWsCvfgpr4nziBLto421QC7FF1tpSn4U85RMMY4GyUD1beoG+FWNdmjPJDn8/2ZTMJhmj4lUY+iTYSQ06NikRghORjTfVA9da50ORjTFU32ayRiahBopCov2R3q5bwI+AqJIWu17QDRonQgntRTr2YGnsTT9GoL/+qUVYyG6A2N88mk9eBt6BG9YPQe0aOjt9YHjUAXvbctPKA8viObxo/+dQLwxz/k0yevaIOTYoYAWhtEUlgttm3SeHTMLgB291luBw3o75ZUCCHjoFuS6zG2Qb5zxCAmbttGx3OThz6mkEyEXQxpDMlBknMGR/m7ZRi0HYyVhhtnPMOGjSU1NirZBgf58IcAQWJ9IzeqcdsnWc02SbETGUQR4TbKeCZCzYFRJQmkwRjixrCpb4vJ0AlD9efYSitE0wAJsRqpy5RuGyMlpOyok9JG1sRjUvQYW5dHpZAmbWsaodsqB+qaC9MhRywc9aiE/OzkQx2LHDUVhdQM15C/BJ0bdhTpTbrDhl3sGDmjZuSKbC9ElwmysyMhQR1UDqokSlCJhn1YunCaaoLXZL5ZqazV6hwppEIwiw+VCXNGQ68KGrJmzVO1q/lFfdLVRR9lRm4YzAvdNAXqZYH9Hl5ruUy8fIr7CTp6QpBFy4WTG5eYllxTieJvW9KnopD5gt1HtamS7ZXXjioDpllVLrCdtcxa8gJyWccOI/+tYt/6ijbaSJtYlbzwFun9RsS9VQVySZeu1V292omjHPR0qKRwC1O6yX50a5N7FDeesPTF4VdlQAQzRfKX28aYqYKlk+jaNrRDeFdcMC3XrtCS2rp0SCsyTO57qgSqh+VpA0LugJampDMmtfJvDcuigJRnV4f3ZMZvZaxOarM4krNGWyZB0nCKYuzaIjWLiHHFkenwkVH23b22/SQ55EnzdFg579U660hQeorPBnmNTPXieqnK2GKPVTPzgBEJJMfczXUyGIDTL/LWMs86p3JnTsP0z3Mo1j3Op1PumPPPNtZhtZo0J155OOuIu5MWQfdx9rFSrNnZGJediaYe3DphP9d1sh6Iy1lnXLW8VuMr2Ae2rhx94PT7FHb3vfioUlOBXv0Wkg5WR/pghe4o/Ce4kJQK9zGqvaWQQtK5KAVLasCpj3570FvGCR/lajyQ/ZFj3/H5Aw2+wPfW5GvO+MwvEAe+4lyMIKg3eElCZxKWk2/xd8FPfCtSFH8U3q74p+C/gl+I+G/D5/j9XfwPowQ5Og=="
+ },
+ "service_by_op": {
+  "cancel_order": {
+   "count": 387,
+   "mean_ms": 2.031,
+   "p50_ms": 1.417,
+   "p90_ms": 2.795,
+   "p95_ms": 3.827,
+   "p99_ms": 7.855,
+   "p99_9_ms": 93.311,
+   "max_ms": 93.311
+  },
+  "order_history": {
+   "count": 121,
+   "mean_ms": 1.202,
+   "p50_ms": 1.096,
+   "p90_ms": 1.622,
+   "p95_ms": 1.854,
+   "p99_ms": 2.465,
+   "p99_9_ms": 2.569,
+   "max_ms": 2.569
+  },
+  "place_order": {
+   "count": 2153,
+   "mean_ms": 3.202,
+   "p50_ms": 2.705,
+   "p90_ms": 4.703,
+   "p95_ms": 6.167,
+   "p99_ms": 9.807,
+   "p99_9_ms": 16.783,
+   "max_ms": 24.063
+  },
+  "price_update": {
+   "count": 382,
+   "mean_ms": 4.986,
+   "p50_ms": 3.825,
+   "p90_ms": 9.447,
+   "p95_ms": 11.695,
+   "p99_ms": 18.223,
+   "p99_9_ms": 31.087,
+   "max_ms": 31.087
+  },
+  "read_order": {
+   "count": 214,
+   "mean_ms": 1.057,
+   "p50_ms": 0.927,
+   "p90_ms": 1.509,
+   "p95_ms": 2.033,
+   "p99_ms": 2.933,
+   "p99_9_ms": 4.751,
+   "max_ms": 4.751
+  },
+  "top_sellers": {
+   "count": 20,
+   "mean_ms": 48.839,
+   "p50_ms": 45.791,
+   "p90_ms": 66.111,
+   "p95_ms": 68.991,
+   "p99_ms": 84.031,
+   "p99_9_ms": 84.031,
+   "max_ms": 84.031
+  },
+  "update_order": {
+   "count": 605,
+   "mean_ms": 2.883,
+   "p50_ms": 2.491,
+   "p90_ms": 4.267,
+   "p95_ms": 5.627,
+   "p99_ms": 7.979,
+   "p99_9_ms": 10.271,
+   "max_ms": 11.343
+  }
+ },
+ "bytes_written": 59928064,
+ "bytes_written_per_write_op": 16996.0,
+ "energy_j": null,
+ "energy_j_per_1000_ops": null,
+ "energy_note": "Intel RAPL not exposed on this host - energy not measured",
+ "container": {
+  "samples": 40,
+  "cpu_pct_mean": 31.0,
+  "cpu_pct_max": 44.2,
+  "mem_mib_max": 824.0
+ },
+ "storage_after": {
+  "data_bytes": 22642688,
+  "index_bytes": 11632640,
+  "total_bytes": 34275328
+ },
+ "host": {
+  "python": "3.13.17",
+  "platform": "Linux-6.18.44-fc-v153-x86_64-with-glibc2.39"
+ },
+ "finished": "2026-10-25T10:50:33"
+}

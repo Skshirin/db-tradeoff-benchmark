@@ -1,0 +1,8 @@
+{
+ "design": "normalised",
+ "tier": "enterprise",
+ "load_s": 30.3,
+ "data_bytes": 47808512,
+ "index_bytes": 29458432,
+ "total_bytes": 77266944
+}

@@ -1,0 +1,318 @@
+{
+ "explainVersion": "1",
+ "stages": [
+  {
+   "$cursor": {
+    "queryPlanner": {
+     "namespace": "shop_ref.orders",
+     "parsedQuery": {
+      "$and": [
+       {
+        "created_at": {
+         "$gte": "2023-06-06 19:39:06.702000"
+        }
+       },
+       {
+        "status": {
+         "$not": {
+          "$eq": "cancelled"
+         }
+        }
+       }
+      ]
+     },
+     "indexFilterSet": false,
+     "queryHash": "899A64D6",
+     "planCacheShapeHash": "899A64D6",
+     "planCacheKey": "5E64CFE8",
+     "optimizationTimeMillis": 3,
+     "maxIndexedOrSolutionsReached": false,
+     "maxIndexedAndSolutionsReached": false,
+     "maxScansToExplodeReached": false,
+     "prunedSimilarIndexes": false,
+     "winningPlan": {
+      "isCached": false,
+      "stage": "PROJECTION_SIMPLE",
+      "transformBy": {
+       "_id": 1
+      },
+      "inputStage": {
+       "stage": "FETCH",
+       "filter": {
+        "status": {
+         "$not": {
+          "$eq": "cancelled"
+         }
+        }
+       },
+       "inputStage": {
+        "stage": "IXSCAN",
+        "keyPattern": {
+         "created_at": 1
+        },
+        "indexName": "created_at_1",
+        "isMultiKey": false,
+        "multiKeyPaths": {
+         "created_at": []
+        },
+        "isUnique": false,
+        "isSparse": false,
+        "isPartial": false,
+        "indexVersion": 2,
+        "direction": "forward",
+        "indexBounds": {
+         "created_at": [
+          "[new Date(1686080346702), new Date(9223372036854775807)]"
+         ]
+        }
+       }
+      }
+     },
+     "rejectedPlans": [
+      {
+       "isCached": false,
+       "stage": "PROJECTION_SIMPLE",
+       "transformBy": {
+        "_id": 1
+       },
+       "inputStage": {
+        "stage": "FETCH",
+        "filter": {
+         "created_at": {
+          "$gte": "2023-06-06 19:39:06.702000"
+         }
+        },
+        "inputStage": {
+         "stage": "IXSCAN",
+         "keyPattern": {
+          "status": 1
+         },
+         "indexName": "status_1",
+         "isMultiKey": false,
+         "multiKeyPaths": {
+          "status": []
+         },
+         "isUnique": false,
+         "isSparse": false,
+         "isPartial": false,
+         "indexVersion": 2,
+         "direction": "forward",
+         "indexBounds": {
+          "status": [
+           "[MinKey, \"cancelled\")",
+           "(\"cancelled\", MaxKey]"
+          ]
+         }
+        }
+       }
+      }
+     ]
+    },
+    "executionStats": {
+     "executionSuccess": true,
+     "nReturned": 49,
+     "executionTimeMillis": 19,
+     "totalKeysExamined": 49,
+     "totalDocsExamined": 49,
+     "executionStages": {
+      "isCached": false,
+      "stage": "PROJECTION_SIMPLE",
+      "nReturned": 49,
+      "executionTimeMillisEstimate": 0,
+      "works": 51,
+      "advanced": 49,
+      "needTime": 0,
+      "needYield": 0,
+      "saveState": 2,
+      "restoreState": 2,
+      "isEOF": 1,
+      "transformBy": {
+       "_id": 1
+      },
+      "inputStage": {
+       "stage": "FETCH",
+       "filter": {
+        "status": {
+         "$not": {
+          "$eq": "cancelled"
+         }
+        }
+       },
+       "nReturned": 49,
+       "executionTimeMillisEstimate": 0,
+       "works": 51,
+       "advanced": 49,
+       "needTime": 0,
+       "needYield": 0,
+       "saveState": 2,
+       "restoreState": 2,
+       "isEOF": 1,
+       "docsExamined": 49,
+       "alreadyHasObj": 0,
+       "inputStage": {
+        "stage": "IXSCAN",
+        "nReturned": 49,
+        "executionTimeMillisEstimate": 0,
+        "works": 50,
+        "advanced": 49,
+        "needTime": 0,
+        "needYield": 0,
+        "saveState": 2,
+        "restoreState": 2,
+        "isEOF": 1,
+        "keyPattern": {
+         "created_at": 1
+        },
+        "indexName": "created_at_1",
+        "isMultiKey": false,
+        "multiKeyPaths": {
+         "created_at": []
+        },
+        "isUnique": false,
+        "isSparse": false,
+        "isPartial": false,
+        "indexVersion": 2,
+        "direction": "forward",
+        "indexBounds": {
+         "created_at": [
+          "[new Date(1686080346702), new Date(9223372036854775807)]"
+         ]
+        },
+        "keysExamined": 49,
+        "seeks": 1,
+        "dupsTested": 0,
+        "dupsDropped": 0
+       }
+      }
+     }
+    }
+   },
+   "nReturned": 49,
+   "executionTimeMillisEstimate": 3
+  },
+  {
+   "$lookup": {
+    "from": "order_items",
+    "as": "it",
+    "localField": "_id",
+    "foreignField": "order_id",
+    "unwinding": {
+     "preserveNullAndEmptyArrays": false
+    }
+   },
+   "totalDocsExamined": 51,
+   "totalKeysExamined": 51,
+   "collectionScans": 0,
+   "indexesUsed": [
+    "order_id_1_line_no_1"
+   ],
+   "nReturned": 50,
+   "executionTimeMillisEstimate": 8
+  },
+  {
+   "$group": {
+    "_id": "$it.product_id",
+    "units": {
+     "$sum": "$it.quantity"
+    }
+   },
+   "maxAccumulatorMemoryUsageBytes": {
+    "units": 6016
+   },
+   "totalOutputDataSizeBytes": 11515,
+   "usedDisk": false,
+   "spills": 0,
+   "spilledDataStorageSize": 0,
+   "numBytesSpilledEstimate": 0,
+   "spilledRecords": 0,
+   "nReturned": 47,
+   "executionTimeMillisEstimate": 8
+  },
+  {
+   "$sort": {
+    "sortKey": {
+     "units": -1
+    },
+    "limit": 10
+   },
+   "totalDataSizeSortedBytesEstimate": 2530,
+   "usedDisk": false,
+   "spills": 0,
+   "spilledDataStorageSize": 0,
+   "nReturned": 10,
+   "executionTimeMillisEstimate": 8
+  }
+ ],
+ "queryShapeHash": "4E3945CA93456B89F8C0C6507F9C27C1D590241D1CB0C5F1ACF9022D646C349B",
+ "serverInfo": {
+  "host": "b026ca9cb60c",
+  "port": 27017,
+  "version": "8.0.34",
+  "gitVersion": "51db4515a6597aedcf6188ee4e48a27e65b065ae"
+ },
+ "serverParameters": {
+  "internalQueryFacetBufferSizeBytes": 104857600,
+  "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+  "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+  "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+  "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+  "internalQueryProhibitBlockingMergeOnMongoS": 0,
+  "internalQueryMaxAddToSetBytes": 104857600,
+  "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+  "internalQueryFrameworkControl": "trySbeRestricted",
+  "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+ },
+ "command": {
+  "aggregate": "orders",
+  "pipeline": [
+   {
+    "$match": {
+     "created_at": {
+      "$gte": "2023-06-06 19:39:06.702000"
+     },
+     "status": {
+      "$ne": "cancelled"
+     }
+    }
+   },
+   {
+    "$lookup": {
+     "from": "order_items",
+     "localField": "_id",
+     "foreignField": "order_id",
+     "as": "it"
+    }
+   },
+   {
+    "$unwind": "$it"
+   },
+   {
+    "$group": {
+     "_id": "$it.product_id",
+     "units": {
+      "$sum": "$it.quantity"
+     }
+    }
+   },
+   {
+    "$sort": {
+     "units": -1
+    }
+   },
+   {
+    "$limit": 10
+   }
+  ],
+  "cursor": {},
+  "$db": "shop_ref"
+ },
+ "ok": 1.0,
+ "$clusterTime": {
+  "clusterTime": "Timestamp(1795439249, 1)",
+  "signature": {
+   "hash": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+   "keyId": 0
+  }
+ },
+ "operationTime": "Timestamp(1795439249, 1)"
+}

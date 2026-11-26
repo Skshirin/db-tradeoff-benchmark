@@ -1,0 +1,9 @@
+{
+ "design": "referenced",
+ "tier": "baseline",
+ "load_s": 1.54,
+ "data_bytes": 7651328,
+ "index_bytes": 7532544,
+ "total_bytes": 15183872,
+ "logical_data_bytes": 14250317
+}

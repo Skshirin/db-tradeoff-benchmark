@@ -1,0 +1,12 @@
+# Tested with Python 3.13.17 (versions below are the ones used for the recorded results)
+PyMySQL==1.2.3
+cryptography==50.0.1      # MySQL 8 caching_sha2_password authentication
+pymongo==4.19.0
+hdrhistogram==0.10.8
+numpy==2.5.3
+pandas==3.0.5
+pyarrow==26.0.0
+scipy==1.18.1
+Faker==40.43.0
+huggingface_hub==2.3.0
+pytest==9.1.1

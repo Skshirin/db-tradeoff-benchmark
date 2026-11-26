@@ -1,0 +1,28 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.cache
+
+# Data downloads (re-downloaded via scripts/download_data.py)
+data/raw/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp

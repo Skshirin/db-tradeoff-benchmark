@@ -1,0 +1,17 @@
+{
+ "tier": "medium",
+ "seed": 2026,
+ "categories": 20,
+ "sellers": 31129,
+ "products": 58007,
+ "customers": 47520,
+ "orders": 50000,
+ "order_items": 51092,
+ "basket_size_mean": 1.022,
+ "basket_size_max": 21,
+ "share_of_units_from_top1pct_products": 0.31,
+ "date_range": [
+  "2000-05-28 15:22:50",
+  "2023-09-08 19:42:19.837000"
+ ]
+}

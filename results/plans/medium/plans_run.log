@@ -1,0 +1,86 @@
+{
+ "normalised/read_order": {
+  "full_table_scan": false,
+  "base_table_scans": [],
+  "derived_table_scans": 0,
+  "index_lookups": 4,
+  "first_line": "-> Nested loop inner join  (cost=1.4 rows=1) (actual time=0.0276..0.0305 rows=1 loops=1)"
+ },
+ "normalised/order_history": {
+  "full_table_scan": false,
+  "base_table_scans": [],
+  "derived_table_scans": 1,
+  "index_lookups": 6,
+  "first_line": "-> Sort: o.created_at DESC, o.id DESC, i.line_no  (actual time=0.386..0.389 rows=13 loops=1)"
+ },
+ "normalised/top_sellers": {
+  "full_table_scan": false,
+  "base_table_scans": [],
+  "derived_table_scans": 1,
+  "index_lookups": 2,
+  "first_line": "-> Limit: 10 row(s)  (actual time=1.92..1.92 rows=10 loops=1)"
+ },
+ "referenced/read_order": {
+  "collscan": false,
+  "ixscan": 0,
+  "stages": [
+   "EXPRESS_IXSCAN"
+  ]
+ },
+ "referenced/order_history": {
+  "collscan": false,
+  "ixscan": 1,
+  "stages": [
+   "EQ_LOOKUP",
+   "FETCH",
+   "IXSCAN",
+   "SORT",
+   "coscan",
+   "filter",
+   "group",
+   "ixseek",
+   "limit",
+   "mkobj",
+   "nlj",
+   "project",
+   "seek",
+   "sort",
+   "union",
+   "unwind"
+  ]
+ },
+ "referenced/top_sellers": {
+  "collscan": false,
+  "ixscan": 3,
+  "stages": [
+   "FETCH",
+   "IXSCAN",
+   "PROJECTION_SIMPLE"
+  ]
+ },
+ "embedded/read_order": {
+  "collscan": false,
+  "ixscan": 0,
+  "stages": [
+   "EXPRESS_IXSCAN"
+  ]
+ },
+ "embedded/order_history": {
+  "collscan": false,
+  "ixscan": 2,
+  "stages": [
+   "FETCH",
+   "IXSCAN",
+   "SORT"
+  ]
+ },
+ "embedded/top_sellers": {
+  "collscan": false,
+  "ixscan": 3,
+  "stages": [
+   "FETCH",
+   "IXSCAN",
+   "PROJECTION_SIMPLE"
+  ]
+ }
+}

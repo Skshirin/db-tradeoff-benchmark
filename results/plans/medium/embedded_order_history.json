@@ -1,0 +1,185 @@
+{
+ "explainVersion": "1",
+ "queryPlanner": {
+  "namespace": "shop_emb.orders",
+  "parsedQuery": {
+   "customer.id": {
+    "$eq": 3902
+   }
+  },
+  "indexFilterSet": false,
+  "queryHash": "02D9CB87",
+  "planCacheShapeHash": "02D9CB87",
+  "planCacheKey": "FEB00F85",
+  "optimizationTimeMillis": 0,
+  "maxIndexedOrSolutionsReached": false,
+  "maxIndexedAndSolutionsReached": false,
+  "maxScansToExplodeReached": false,
+  "prunedSimilarIndexes": false,
+  "winningPlan": {
+   "isCached": false,
+   "stage": "SORT",
+   "sortPattern": {
+    "created_at": -1,
+    "_id": -1
+   },
+   "memLimit": 104857600,
+   "limitAmount": 10,
+   "type": "simple",
+   "inputStage": {
+    "stage": "FETCH",
+    "inputStage": {
+     "stage": "IXSCAN",
+     "keyPattern": {
+      "customer.id": 1,
+      "created_at": 1
+     },
+     "indexName": "customer.id_1_created_at_1",
+     "isMultiKey": false,
+     "multiKeyPaths": {
+      "customer.id": [],
+      "created_at": []
+     },
+     "isUnique": false,
+     "isSparse": false,
+     "isPartial": false,
+     "indexVersion": 2,
+     "direction": "forward",
+     "indexBounds": {
+      "customer.id": [
+       "[3902, 3902]"
+      ],
+      "created_at": [
+       "[MinKey, MaxKey]"
+      ]
+     }
+    }
+   }
+  },
+  "rejectedPlans": []
+ },
+ "executionStats": {
+  "executionSuccess": true,
+  "nReturned": 10,
+  "executionTimeMillis": 1,
+  "totalKeysExamined": 22,
+  "totalDocsExamined": 22,
+  "executionStages": {
+   "isCached": false,
+   "stage": "SORT",
+   "nReturned": 10,
+   "executionTimeMillisEstimate": 0,
+   "works": 34,
+   "advanced": 10,
+   "needTime": 23,
+   "needYield": 0,
+   "saveState": 0,
+   "restoreState": 0,
+   "isEOF": 1,
+   "sortPattern": {
+    "created_at": -1,
+    "_id": -1
+   },
+   "memLimit": 104857600,
+   "limitAmount": 10,
+   "type": "simple",
+   "totalDataSizeSorted": 5531,
+   "usedDisk": false,
+   "spills": 0,
+   "spilledDataStorageSize": 0,
+   "inputStage": {
+    "stage": "FETCH",
+    "nReturned": 22,
+    "executionTimeMillisEstimate": 0,
+    "works": 23,
+    "advanced": 22,
+    "needTime": 0,
+    "needYield": 0,
+    "saveState": 0,
+    "restoreState": 0,
+    "isEOF": 1,
+    "docsExamined": 22,
+    "alreadyHasObj": 0,
+    "inputStage": {
+     "stage": "IXSCAN",
+     "nReturned": 22,
+     "executionTimeMillisEstimate": 0,
+     "works": 23,
+     "advanced": 22,
+     "needTime": 0,
+     "needYield": 0,
+     "saveState": 0,
+     "restoreState": 0,
+     "isEOF": 1,
+     "keyPattern": {
+      "customer.id": 1,
+      "created_at": 1
+     },
+     "indexName": "customer.id_1_created_at_1",
+     "isMultiKey": false,
+     "multiKeyPaths": {
+      "customer.id": [],
+      "created_at": []
+     },
+     "isUnique": false,
+     "isSparse": false,
+     "isPartial": false,
+     "indexVersion": 2,
+     "direction": "forward",
+     "indexBounds": {
+      "customer.id": [
+       "[3902, 3902]"
+      ],
+      "created_at": [
+       "[MinKey, MaxKey]"
+      ]
+     },
+     "keysExamined": 22,
+     "seeks": 1,
+     "dupsTested": 0,
+     "dupsDropped": 0
+    }
+   }
+  }
+ },
+ "queryShapeHash": "1C387B4067D3549C500C98FE738B5E1EE3B1E905B7B4DE42A4B534B15FAB56B1",
+ "command": {
+  "find": "orders",
+  "filter": {
+   "customer.id": 3902
+  },
+  "sort": {
+   "created_at": -1,
+   "_id": -1
+  },
+  "limit": 10,
+  "$db": "shop_emb"
+ },
+ "serverInfo": {
+  "host": "b026ca9cb60c",
+  "port": 27017,
+  "version": "8.0.34",
+  "gitVersion": "51db4515a6597aedcf6188ee4e48a27e65b065ae"
+ },
+ "serverParameters": {
+  "internalQueryFacetBufferSizeBytes": 104857600,
+  "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+  "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+  "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+  "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+  "internalQueryProhibitBlockingMergeOnMongoS": 0,
+  "internalQueryMaxAddToSetBytes": 104857600,
+  "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+  "internalQueryFrameworkControl": "trySbeRestricted",
+  "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+ },
+ "ok": 1.0,
+ "$clusterTime": {
+  "clusterTime": "Timestamp(1795440245, 50)",
+  "signature": {
+   "hash": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+   "keyId": 0
+  }
+ },
+ "operationTime": "Timestamp(1795440245, 50)"
+}

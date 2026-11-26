@@ -1,0 +1,26 @@
+{
+ "reviews": 1549990,
+ "verified": 1376341,
+ "verified_priced": 471779,
+ "products_with_price_in_meta": 68745,
+ "products_used": 58007,
+ "categories": 20,
+ "sellers": 31129,
+ "customers": 433546,
+ "orders": 455907,
+ "order_items": 465934,
+ "meta_files": [
+  "meta_All_Beauty.jsonl",
+  "meta_Digital_Music.jsonl",
+  "meta_Gift_Cards.jsonl",
+  "meta_Health_and_Personal_Care.jsonl",
+  "meta_Magazine_Subscriptions.jsonl"
+ ],
+ "review_files": [
+  "All_Beauty.jsonl",
+  "Digital_Music.jsonl",
+  "Gift_Cards.jsonl",
+  "Health_and_Personal_Care.jsonl",
+  "Magazine_Subscriptions.jsonl"
+ ]
+}

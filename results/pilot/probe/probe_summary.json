@@ -1,0 +1,262 @@
+[
+ {
+  "design": "normalised",
+  "tier": "medium",
+  "mix": "read_heavy",
+  "clients": 32,
+  "rate": 100,
+  "throughput": 105.7,
+  "p99_ms": 5.895,
+  "keeps_up": true
+ },
+ {
+  "design": "normalised",
+  "tier": "medium",
+  "mix": "read_heavy",
+  "clients": 32,
+  "rate": 200,
+  "throughput": 206.8,
+  "p99_ms": 6.559,
+  "keeps_up": true
+ },
+ {
+  "design": "normalised",
+  "tier": "medium",
+  "mix": "read_heavy",
+  "clients": 32,
+  "rate": 400,
+  "throughput": 398.4,
+  "p99_ms": 5.315,
+  "keeps_up": true
+ },
+ {
+  "design": "normalised",
+  "tier": "medium",
+  "mix": "read_heavy",
+  "clients": 32,
+  "rate": 800,
+  "throughput": 805.9,
+  "p99_ms": 8.575,
+  "keeps_up": true
+ },
+ {
+  "design": "normalised",
+  "tier": "medium",
+  "mix": "read_heavy",
+  "clients": 32,
+  "rate": 1600,
+  "throughput": 1564.9,
+  "p99_ms": 207.871,
+  "keeps_up": false
+ },
+ {
+  "design": "normalised",
+  "tier": "medium",
+  "mix": "write_heavy",
+  "clients": 32,
+  "rate": 100,
+  "throughput": 105.7,
+  "p99_ms": 49.247,
+  "keeps_up": true
+ },
+ {
+  "design": "normalised",
+  "tier": "medium",
+  "mix": "write_heavy",
+  "clients": 32,
+  "rate": 200,
+  "throughput": 206.7,
+  "p99_ms": 13.887,
+  "keeps_up": true
+ },
+ {
+  "design": "normalised",
+  "tier": "medium",
+  "mix": "write_heavy",
+  "clients": 32,
+  "rate": 400,
+  "throughput": 398.4,
+  "p99_ms": 30.431,
+  "keeps_up": true
+ },
+ {
+  "design": "normalised",
+  "tier": "medium",
+  "mix": "write_heavy",
+  "clients": 32,
+  "rate": 800,
+  "throughput": 804.7,
+  "p99_ms": 112.831,
+  "keeps_up": true
+ },
+ {
+  "design": "normalised",
+  "tier": "medium",
+  "mix": "write_heavy",
+  "clients": 32,
+  "rate": 1600,
+  "throughput": 525.4,
+  "p99_ms": 14442.495,
+  "keeps_up": false
+ },
+ {
+  "design": "referenced",
+  "tier": "medium",
+  "mix": "read_heavy",
+  "clients": 32,
+  "rate": 100,
+  "throughput": 105.8,
+  "p99_ms": 20.431,
+  "keeps_up": true
+ },
+ {
+  "design": "referenced",
+  "tier": "medium",
+  "mix": "read_heavy",
+  "clients": 32,
+  "rate": 200,
+  "throughput": 206.8,
+  "p99_ms": 37.279,
+  "keeps_up": true
+ },
+ {
+  "design": "referenced",
+  "tier": "medium",
+  "mix": "read_heavy",
+  "clients": 32,
+  "rate": 400,
+  "throughput": 396.6,
+  "p99_ms": 52.415,
+  "keeps_up": true
+ },
+ {
+  "design": "referenced",
+  "tier": "medium",
+  "mix": "read_heavy",
+  "clients": 32,
+  "rate": 800,
+  "throughput": 678.6,
+  "p99_ms": 1937.407,
+  "keeps_up": false
+ },
+ {
+  "design": "referenced",
+  "tier": "medium",
+  "mix": "write_heavy",
+  "clients": 32,
+  "rate": 100,
+  "throughput": 105.7,
+  "p99_ms": 52.767,
+  "keeps_up": true
+ },
+ {
+  "design": "referenced",
+  "tier": "medium",
+  "mix": "write_heavy",
+  "clients": 32,
+  "rate": 200,
+  "throughput": 205.9,
+  "p99_ms": 111.679,
+  "keeps_up": true
+ },
+ {
+  "design": "referenced",
+  "tier": "medium",
+  "mix": "write_heavy",
+  "clients": 32,
+  "rate": 400,
+  "throughput": 271.9,
+  "p99_ms": 7098.367,
+  "keeps_up": false
+ },
+ {
+  "design": "embedded",
+  "tier": "medium",
+  "mix": "read_heavy",
+  "clients": 32,
+  "rate": 100,
+  "throughput": 105.7,
+  "p99_ms": 12.063,
+  "keeps_up": true
+ },
+ {
+  "design": "embedded",
+  "tier": "medium",
+  "mix": "read_heavy",
+  "clients": 32,
+  "rate": 200,
+  "throughput": 206.9,
+  "p99_ms": 16.223,
+  "keeps_up": true
+ },
+ {
+  "design": "embedded",
+  "tier": "medium",
+  "mix": "read_heavy",
+  "clients": 32,
+  "rate": 400,
+  "throughput": 398.4,
+  "p99_ms": 17.599,
+  "keeps_up": true
+ },
+ {
+  "design": "embedded",
+  "tier": "medium",
+  "mix": "read_heavy",
+  "clients": 32,
+  "rate": 800,
+  "throughput": 805.6,
+  "p99_ms": 22.095,
+  "keeps_up": true
+ },
+ {
+  "design": "embedded",
+  "tier": "medium",
+  "mix": "read_heavy",
+  "clients": 32,
+  "rate": 1600,
+  "throughput": 1589.6,
+  "p99_ms": 28.095,
+  "keeps_up": true
+ },
+ {
+  "design": "embedded",
+  "tier": "medium",
+  "mix": "write_heavy",
+  "clients": 32,
+  "rate": 100,
+  "throughput": 105.5,
+  "p99_ms": 29.311,
+  "keeps_up": true
+ },
+ {
+  "design": "embedded",
+  "tier": "medium",
+  "mix": "write_heavy",
+  "clients": 32,
+  "rate": 200,
+  "throughput": 206.7,
+  "p99_ms": 43.359,
+  "keeps_up": true
+ },
+ {
+  "design": "embedded",
+  "tier": "medium",
+  "mix": "write_heavy",
+  "clients": 32,
+  "rate": 400,
+  "throughput": 398.4,
+  "p99_ms": 86.975,
+  "keeps_up": true
+ },
+ {
+  "design": "embedded",
+  "tier": "medium",
+  "mix": "write_heavy",
+  "clients": 32,
+  "rate": 800,
+  "throughput": 636.1,
+  "p99_ms": 2871.295,
+  "keeps_up": false
+ }
+]

@@ -1,0 +1,105 @@
+{
+ "normalised/read_order": {
+  "full_table_scan": false,
+  "base_table_scans": [],
+  "derived_or_temp_table_scans": 0,
+  "index_lookups": 4,
+  "first_line": "-> Nested loop inner join  (cost=1.4 rows=1) (actual time=0.0355..0.0374 rows=1 loops=1)"
+ },
+ "normalised/order_history": {
+  "full_table_scan": false,
+  "base_table_scans": [],
+  "derived_or_temp_table_scans": 1,
+  "index_lookups": 6,
+  "first_line": "-> Sort: o.created_at DESC, o.id DESC, i.line_no  (actual time=1.03..1.03 rows=11 loops=1)"
+ },
+ "normalised/top_sellers": {
+  "full_table_scan": false,
+  "base_table_scans": [],
+  "derived_or_temp_table_scans": 1,
+  "index_lookups": 2,
+  "first_line": "-> Limit: 10 row(s)  (actual time=8.19..8.19 rows=10 loops=1)"
+ },
+ "referenced/read_order": {
+  "collscan": false,
+  "ixscan": 0,
+  "stages": [
+   "EXPRESS_IXSCAN"
+  ]
+ },
+ "referenced/order_history": {
+  "collscan": false,
+  "ixscan": 1,
+  "stages": [
+   "EQ_LOOKUP",
+   "FETCH",
+   "IXSCAN",
+   "SORT",
+   "coscan",
+   "filter",
+   "group",
+   "ixseek",
+   "limit",
+   "mkobj",
+   "nlj",
+   "project",
+   "seek",
+   "sort",
+   "union",
+   "unwind"
+  ]
+ },
+ "referenced/top_sellers": {
+  "collscan": false,
+  "ixscan": 3,
+  "stages": [
+   "FETCH",
+   "IXSCAN",
+   "PROJECTION_SIMPLE"
+  ]
+ },
+ "embedded/read_order": {
+  "collscan": false,
+  "ixscan": 0,
+  "stages": [
+   "EXPRESS_IXSCAN"
+  ]
+ },
+ "embedded/order_history": {
+  "collscan": false,
+  "ixscan": 2,
+  "stages": [
+   "FETCH",
+   "IXSCAN",
+   "SORT"
+  ]
+ },
+ "embedded/top_sellers": {
+  "collscan": false,
+  "ixscan": 3,
+  "stages": [
+   "FETCH",
+   "IXSCAN",
+   "PROJECTION_SIMPLE"
+  ]
+ },
+ "storage": {
+  "normalised": {
+   "data_bytes": 47808512,
+   "index_bytes": 29458432,
+   "total_bytes": 77266944
+  },
+  "referenced": {
+   "data_bytes": 25550848,
+   "index_bytes": 50561024,
+   "total_bytes": 76111872,
+   "logical_data_bytes": 68666738
+  },
+  "embedded": {
+   "data_bytes": 56750080,
+   "index_bytes": 42622976,
+   "total_bytes": 99373056,
+   "logical_data_bytes": 119145066
+  }
+ }
+}
